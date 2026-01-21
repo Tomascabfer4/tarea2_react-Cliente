@@ -1,0 +1,9 @@
+.imagen-producto {
+  width: 90%;
+  height: 220px;
+  object-fit: contain;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #2a2a3e, #1a1a28);
+  padding: 20px;
+  margin-bottom: 20px;
+}

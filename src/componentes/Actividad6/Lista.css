@@ -1,0 +1,39 @@
+.lista-caracteristicas {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background: #252536;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.lista-caracteristicas li {
+  padding: 14px 18px;
+  border-bottom: 1px solid #3a3a4e;
+  color: #e0e0e0;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.lista-caracteristicas li:last-child {
+  border-bottom: none;
+}
+
+.lista-caracteristicas li:nth-child(2) {
+  font-weight: 700;
+  color: #4ade80;
+  font-size: 1.2rem;
+}
+
+.lista-caracteristicas li:nth-child(2)::before {
+  content: "💰 ";
+}
+
+.lista-caracteristicas li:nth-child(3) {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.lista-caracteristicas li:nth-child(3)::before {
+  content: "📅 ";
+}
